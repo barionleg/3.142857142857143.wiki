@@ -8,6 +8,8 @@ hARmoniclick pi
 <img width="720" height="228" alt="image" src="https://barionleg.github.io/3.142857142857143/3,142857142857143.gif" />
 
 ___
+
+linked to [SAAMi flaggan](https://sv.wikipedia.org/wiki/Samiska_flaggan)
 ___
 
 <img width="600" height="770" alt="image" src="https://github.com/user-attachments/assets/25351dc3-8d3c-4d90-9587-c5eaeea3ba05" />
