@@ -1,6 +1,6 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
-# ₾'GrandPi'元'ÅRAнтი იჼიsiერად qpi ⚻ი ☰ 3,142857142857143 
+# Pi'元'  qpi ⚻ი ☰ 3,142857142857143 
 
 
 https://barionleg.github.io/qpi/index.html
