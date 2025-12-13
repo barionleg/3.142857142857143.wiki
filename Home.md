@@ -3,7 +3,7 @@
 
 # ☧ Ж_QµAИТТ_тт 
 
-hARmoniclick pi
+hARmoniclick pi 
 
 <img width="720" height="228" alt="image" src="https://barionleg.github.io/3.142857142857143/3,142857142857143.gif" />
 
@@ -22,3 +22,20 @@ ___
 88 && 108 
 
 <img width="915" height="459" alt="image" src="https://github.com/user-attachments/assets/c6c85237-0fc8-462a-9ea1-3e6987f07bb0" />
+
+
+___
+___
+
+# Пი (π) ☢ ЯჶR  (ЯфR)
+
+შესაძლოა პიკანტური პი ანუ *µ☢Л元₽ЭЄ̈₾* пикантный  spicy (dePicy)???
+
+₽$.:჻ 
+
+Pleace tell me your mind, what I schould call that Harmoniclick Pi, wich will be made a proud all other Planets about those GrandParants from here.
+
+
+3142857142857143ლი ბ.
+
+
