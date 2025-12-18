@@ -2,7 +2,7 @@
 
 Knight in Tigers Skin (Artificiel)
 
-Audiobook_db:_Knight_in_Tigers_Skin_(Artificiel)_Project_by_irakli_bardavelid3e_sample_wroten_on_Nordic
+Audiobook_db:_Knight_in_Tigers_Skin_(Artificiel)_RENEWEd_Georgien_STATE_DB'00PERA℞_Project_by_irakli_bardavelid3e_sample_wroten_on_Nordic
 
 https://aibolem.github.io/db/asia/mps/mps001.html
 
