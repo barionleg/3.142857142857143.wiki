@@ -1,4 +1,8 @@
-[Welcome to the ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
+[Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
+
+☧i_d'hÅRmoniclick 
+
+ირი.ბ. (PiПинიÅ℞ ©'იმერული პიპინია ©ÅмеРµЛN მუსიკის სამსახურში, სიმებისა და სტრუნების აქსიომ თეორიებზე დაყრდნობით. უმარტივესი ინტუიტიური ვიზუალიზაცია გიტჰაბ გიტბოკზე Extented Peiod Element Chemical (Table) TbIicsÅP ℞emembærungㅎer შემქმნელ გამხსენებლებისაგან )
 
 
 https://barionleg.github.io/3.142857142857143/
