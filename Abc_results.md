@@ -18,12 +18,13 @@ also harmonic obertones numbers was perfect for to count next 🐾 tasks
 
 click on images to arrive to task, there enought feel 110 at begining
 
-[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6f988e79-bc6a-40f7-8e13-64fb1d6aee1f" />
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/127919d5-a270-47ef-bfef-4f847c85687f" />
 ](https://www.oberton.org/en/overtone-singing/harmonic-series/#top:~:text=Frequencies%20of%20Harmonics%20Calculator)
 
 ... and 440 & 220 here 
 
-[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/249dacaa-64fc-426e-a292-cd177660eda0" />
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1421faf1-069d-45bb-9749-8324ec7f1ff0" />
 ](https://www.oberton.org/en/overtone-singing/harmonic-series/#top:~:text=b%20%3D%20second%20frequency-,Cent%20Calculator,-Frequency%20a%20%5BHertz)
 
 
@@ -36,12 +37,8 @@ sounds kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
 
 https://youtu.be/5uaT96djOes
 
-[<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/ba87492c-83ea-442e-a6c4-625d289c482d" />
-](https://youtu.be/5uaT96djOes
-)
 
-
-
-
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/88f1f6df-dd67-4d28-a0e8-cc0ee4740b64" />
+](https://youtu.be/5uaT96djOes)
 
 
