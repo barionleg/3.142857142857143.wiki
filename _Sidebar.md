@@ -4,3 +4,26 @@
 
 [<img width="348" height="267" alt="image" src="https://github.com/user-attachments/assets/704e935c-082e-494c-8b0d-39158d833e13" />
 ](https://www.tdk.com/en/porsche/index.html?corp_topben=)
+
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/375e17c8-d918-4c30-8661-c941dbda1ffb" />
+
+
+<img width="281" height="38" alt="image" src="https://github.com/user-attachments/assets/227d4fea-87fd-4ce9-b7f9-d25cfa400e9b" />
+
+[NTCRP Series Thermal Time Constant (Thermal Response)](https://product.tdk.com/en/techlibrary/solutionguide/ntcrp-thermal-response.html)
+
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/d7e81a42-56ad-4ba5-9cb0-70b5a1734e24" />
+
+# TdK <|> Kb_T   [Thermistor](https://en.wikipedia.org/wiki/Thermistor)
+
+[electronic symbole:](https://en.wikipedia.org/wiki/Electronic_symbol)
+
+[<img width="84" height="82" alt="image" src="https://github.com/user-attachments/assets/85e4c72e-6ac8-41df-9f9c-469de2ea9519" />](https://www.teamwavelength.com/thermistor-basics/)
+
+<img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/35a1e020-ba9b-4fc6-b941-2ab2302e31e2" />
+
+What is an NTC [Thermistor](https://en.wikipedia.org/wiki/Thermistor)? NTC ([Negative Temperature Coefficient](https://www.google.com/search?q=Negative-temperature-coefficient+(NTC)+thermistor&sourceid=chrome&ie=UTF-8)) thermistors are thermally sensitive semiconductor resistors which show a sharp decrease in resistance as temperature increases.
+
+about [Time_constant](https://en.wikipedia.org/wiki/Time_constant)
+
+more on TemphiCA 
