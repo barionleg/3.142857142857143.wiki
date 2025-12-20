@@ -1,5 +1,7 @@
 тО LiвЭ for several times, but they try to hide it, be dangerous for them, because they  do not know what they condamned for ... maschinält! better I warn them!
 
+[Constant list (table)](https://en.wikipedia.org/wiki/List_of_physical_constants)
+
 <img width="352" height="248" alt="bjust_4_254_olja_kv_fax" src="https://github.com/user-attachments/assets/a83ef0a8-4f24-40e6-be36-d434f698f521" />
 
 [<img width="348" height="267" alt="image" src="https://github.com/user-attachments/assets/704e935c-082e-494c-8b0d-39158d833e13" />
@@ -25,5 +27,8 @@
 What is an NTC [Thermistor](https://en.wikipedia.org/wiki/Thermistor)? NTC ([Negative Temperature Coefficient](https://www.google.com/search?q=Negative-temperature-coefficient+(NTC)+thermistor&sourceid=chrome&ie=UTF-8)) thermistors are thermally sensitive semiconductor resistors which show a sharp decrease in resistance as temperature increases.
 
 about [Time_constant](https://en.wikipedia.org/wiki/Time_constant)
+
+<img width="314" height="452" alt="image" src="https://github.com/user-attachments/assets/69958157-ce7e-4ca6-b35b-83c2156b6f08" />
+
 
 more on TemphiCA 
