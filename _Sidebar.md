@@ -28,7 +28,20 @@ What is an NTC [Thermistor](https://en.wikipedia.org/wiki/Thermistor)? NTC ([Neg
 
 about [Time_constant](https://en.wikipedia.org/wiki/Time_constant)
 
-<img width="314" height="452" alt="image" src="https://github.com/user-attachments/assets/69958157-ce7e-4ca6-b35b-83c2156b6f08" />
+[<img width="314" height="452" alt="image" src="https://github.com/user-attachments/assets/69958157-ce7e-4ca6-b35b-83c2156b6f08" />](https://ru.wikipedia.org/wiki/Закон_смещения_Вина)
+--
+Aud_I/Ø ----------------------------------------------------------------------- теппловая постоянная времени
 
+ThermoAcoustic he@z (heÅTтz) Constant ,,,nnnnnnnnnnnnn,:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
-more on TemphiCA 
+more on [TemphiCA @20251221_00:55](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
+
+[шikipediatre](https://github.com/barionleg/colorbrewerY/wiki)
+
+[<img width="335" height="74" alt="image" src="https://github.com/user-attachments/assets/1f716d00-ef04-4e2c-ab5f-98f743a3b4d4" />
+](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
+
+if B.C. ♃ J.d. 982146.538681
+
+[J.ძ. 🚡 link](https://aa.usno.navy.mil/calculated/juliandate?ID=AA&date=2025-12-21&era=BC&time=00%3A55%3A42.000&submit=Get+Date)
+
