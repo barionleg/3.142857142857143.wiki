@@ -277,7 +277,7 @@ ___
 ___
 
 
-# Article [π² м/с²](https://github.com/ibanknatoPrad/doconce/wiki#:~:text=links%20to%20explore-,ARTICLE%20%CF%80%C2%B2%20%D0%BC/%D1%81%C2%B2,-%D0%94%D0%AD%D0%A1%D0%B8%D0%A2%D0%A2%D0%B8%D1%88%D0%B8%20%D0%9B%D1%91%D1%82%20%D0%BD%D0%90%D0%B7%D0%90%D1%82) wroten on: https://github.com/ibanknatoPrad/doconce/wiki/Home
+# Article [π² м/с²]
 
 ДЭСиТТиши Лёт нАзАт ⏮: 
 
@@ -421,6 +421,8 @@ The Point is we can never write out Pi in a fall althoughThe Point is we can nev
 თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
 
 ___
+
+Article [π² м/с²](https://github.com/ibanknatoPrad/doconce/wiki#:~:text=links%20to%20explore-,ARTICLE%20%CF%80%C2%B2%20%D0%BC/%D1%81%C2%B2,-%D0%94%D0%AD%D0%A1%D0%B8%D0%A2%D0%A2%D0%B8%D1%88%D0%B8%20%D0%9B%D1%91%D1%82%20%D0%BD%D0%90%D0%B7%D0%90%D1%82) 
 
 wroten on: https://github.com/ibanknatoPrad/doconce/wiki/Home
 
