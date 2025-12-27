@@ -6,3 +6,7 @@ ___
 ___
 
 ![Samisk_flag20info787988](https://github.com/user-attachments/assets/80e126f6-51ce-459e-86e8-ce888bb1dfc7)
+
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1fa5d2ac-9168-4751-896e-a15538025c9c" />
+](https://youtu.be/1VL2fl1_wB8?t=916)
