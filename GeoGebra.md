@@ -1,4 +1,4 @@
-[GeoGebra on 3.142857142857143 ირი₽]()
+[GeoGebra on 3.142857142857143 ირი₽](https://github.com/barionleg/3.142857142857143/wiki/GeoGebra)
 
 [GeoGebra ](https://www.geogebra.org/m/XUv5mXTm)
 
