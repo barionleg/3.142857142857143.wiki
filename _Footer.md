@@ -10,3 +10,7 @@ ___
 
 [<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1fa5d2ac-9168-4751-896e-a15538025c9c" />
 ](https://youtu.be/1VL2fl1_wB8?t=916)
+
+სამპიჟორჟიენ
+
+<img width="600" height="770" alt="image" src="https://github.com/user-attachments/assets/4a7a1fb3-7f76-4479-aece-94ad3d9e36ce" />
