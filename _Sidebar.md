@@ -1,4 +1,7 @@
-### indexed wiki: https://github-wiki-see.page/m/barionleg/3.142857142857143/wiki
+### [indexed git wiki:](https://github-wiki-see.page/m/barionleg/3.142857142857143/wiki) 
+
+<img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/0c175270-314e-4a88-bf8f-0eb512c8244d" />
+
 
 тО LiвЭ for several times, but they try to hide it, be dangerous for them, because they  do not know what they condamned for ... maschinält! better I warn them!
 
