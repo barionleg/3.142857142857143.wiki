@@ -7,7 +7,7 @@
 
 [Constant list (table)](https://en.wikipedia.org/wiki/List_of_physical_constants)
 
-## i.bardavelid3E (Men'de'Lёv PomAhøв)
+## i.bardavelid3E (Men'de'Lёv π.჻☧omÅhøв d'вÅg☧Aт©н)
 
 <img width="352" height="248" alt="bjust_4_254_olja_kv_fax" src="https://github.com/user-attachments/assets/a83ef0a8-4f24-40e6-be36-d434f698f521" />
 
