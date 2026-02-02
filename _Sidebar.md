@@ -1,3 +1,5 @@
+### indexed wiki: https://github-wiki-see.page/m/barionleg/3.142857142857143/wiki
+
 тО LiвЭ for several times, but they try to hide it, be dangerous for them, because they  do not know what they condamned for ... maschinält! better I warn them!
 
 [Constant list (table)](https://en.wikipedia.org/wiki/List_of_physical_constants)
