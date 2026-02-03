@@ -25,16 +25,16 @@ ___
 linked to [SAAMi flaggan](https://sv.wikipedia.org/wiki/Samiska_flaggan)
 ___
 
-<img width="600" height="770" alt="image" src="https://github.com/user-attachments/assets/25351dc3-8d3c-4d90-9587-c5eaeea3ba05" />
+<img width="600" height="770" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/saami_flaggan_med_qpi.png" />
 
 ___
 ___
 
-<img width="420" height="400" alt="image" src="https://github.com/user-attachments/assets/86a0d406-defa-45c4-889b-29afc4b5a447" />
+<img width="420" height="400" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/bardo_qpi.png" />
 
 88 && 108 
 
-<img width="915" height="459" alt="image" src="https://github.com/user-attachments/assets/c6c85237-0fc8-462a-9ea1-3e6987f07bb0" />
+<img width="915" height="459" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/88_108.png" />
 
 ___
 
@@ -64,13 +64,13 @@ www.tsijournals.com | Февраль-2018
 Невозможно, чтобы какой-либо круг имел точно такую ​​же площадь, как любой квадрат. Как и скорость света, π — это значение, которое говорит о
 устройстве космоса (рис. 1-3).
 
-<img width="578" height="277" alt="image" src="https://github.com/user-attachments/assets/19b23eb8-e595-4583-bdaa-9fe796394308" />
+<img width="578" height="277" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/diameter.png" />
 
 Рис. 1. Как и скорость света, π — это значение, которое говорит о устройстве космоса.
 Самые ранние письменные приближения π были представлены дробью 25/8, найденной в Египте и Вавилоне, датируемой еще
 1900 годом до н.э. В 250 году до н.э. греческий математик Архимед использовал геометрический подход, нарисовав шестиугольник внутри и снаружи круга и удваивая число сторон, пока не получил 96-сторонний многоугольник. Таким образом, он смог вычислить, что число π находится в диапазоне от 223/71 до 22/7, что составляет приблизительно 3,1408. Развитие компьютеров позволило американскому математику Джону Ренчу в 1949 году точно вычислить 1120 цифр, а сегодня, благодаря суперкомпьютерным мощностям, вычислено более триллиона цифр.
 
-<img width="545" height="381" alt="image" src="https://github.com/user-attachments/assets/2c0330f1-f897-4aa5-8617-8183cbbbe6a5" />
+<img width="545" height="381" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/dlina_okrujnosti.png" />
 
 Рис. 2. Греческий математик Архимед использовал геометрический подход, нарисовав шестиугольник внутри и снаружи круга и удваивая число сторон, пока не получил 96-сторонний многоугольник.
 
@@ -85,7 +85,7 @@ www.tsijournals.com | Февраль-2018
 
 3
 
-<img width="663" height="425" alt="image" src="https://github.com/user-attachments/assets/edd5d2db-f9ab-48dd-b234-364a63c005f5" />
+<img width="663" height="425" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/majatnik.png" />
 
 РИС. 3. При использовании уравнения, описывающего половину периода колебаний маятника, если T и L оба равны «единице»,
 ускорение свободного падения Земли должно быть представлено значением «π² м/с²».
@@ -97,7 +97,7 @@ www.tsijournals.com | Февраль-2018
 со вторым законом Ньютона и принципом эквивалентности Эйнштейна, автор обнаружил, что происходит нечто удивительное, когда
 единицы измерения времени, длины, силы и энергии принимаются равными «единице» (рис. 4).
 
-<img width="657" height="553" alt="image" src="https://github.com/user-attachments/assets/4a58c2f5-e2a0-4532-bf19-b4063e27c2d9" />
+<img width="657" height="553" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/Скорость_свЭта.png" />
 
 Рис. 4. Скорость света должна бытьe определяется как «ровно 299 792 458 метров в секунду в вакууме,
 когда значения длины и времени определяются при напряженности гравитационного поля π² м/с²
@@ -141,13 +141,13 @@ www.tsijournals.com | თებერვალი-2018
 2
 შეუძლებელია ნებისმიერი წრის მიერ კვადრატის ზუსტად იგივე ფართობის წარმოქმნა. სინათლის სიჩქარის მსგავსად, π არის მნიშვნელობა, რომელიც კოსმოსის დიზაინზე მიუთითებს (სურ. 1-3).
 
-<img width="654" height="265" alt="image" src="https://github.com/user-attachments/assets/4fb7b627-a115-4f2b-9ee9-bc49d7b903bd" />
+<img width="654" height="265" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/cric_diametri.png" />
 
 
 სურ. 1. სინათლის სიჩქარის მსგავსად, π არის მნიშვნელობა, რომელიც კოსმოსის დიზაინზე მიუთითებს.
 π-ს ყველაზე ადრეული წერილობითი მიახლოებები ნაჩვენებია ეგვიპტესა და ბაბილონში ნაპოვნი წილადით 25/8, რომელიც ძვ. წ. 1900 წლით თარიღდება. ძვ. წ. 250 წელს ბერძენმა მათემატიკოსმა არქიმედემ გამოიყენა გეომეტრიული მიდგომა წრის შიგნით და გარეთ ექვსკუთხედის დახატვით და გვერდების რაოდენობის გაორმაგებით, სანამ 96-გვერდიან პოლიგონს არ მიაღწევდა. ამით მან შეძლო გამოეთვალა, რომ π 223/71-სა და 22/7-ს შორის იყო, რაც დაახლოებით 3.1408-ის ტოლი მნიშვნელობაა. კომპიუტერების განვითარებამ ამერიკელ მათემატიკოს ჯონ რენჩს 1949 წელს 1120 ციფრის ზუსტად მიღწევის საშუალება მისცა და დღეს სუპერკომპიუტერული სიმძლავრის წყალობით ტრილიონზე მეტი მიმდინარე ციფრია გამოთვლილი.
 
-<img width="545" height="381" alt="translated_image_ka (1)" src="https://github.com/user-attachments/assets/af7c7c2d-b7fc-4e25-b5c6-5fa7ef75f011" />
+<img width="545" height="381" alt="translated_image_ka (1)" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/cric_gareshemociruloba.png" />
 
 
 სურ. 2. ბერძენმა მათემატიკოსმა არქიმედემ გამოიყენა გეომეტრიული მიდგომა წრის შიგნით და გარეთ ექვსკუთხედის დახატვით და გვერდების რაოდენობის გაორმაგებით, სანამ 96-გვერდიან პოლიგონს არ მიაღწევდა.
@@ -155,13 +155,13 @@ www.tsijournals.com | თებერვალი-2018
 www.tsijournals.com | თებერვალი-2018
 3
 
-<img width="663" height="425" alt="translated_image_ka" src="https://github.com/user-attachments/assets/3d7e32df-cca6-41da-bd71-c0136cbbf18b" />
+<img width="663" height="425" alt="translated_image_ka" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/qanqaris_sigrde.png" />
 
 
 სურ. 3. ქანქარას ნახევარპერიოდის აღმწერი განტოლების გამოყენებისას, თუ T და L ორივე დაყენებულია „ერთად“, დედამიწის გრავიტაციის აჩქარება უნდა იყოს წარმოდგენილი „π 2 მ/წმ 2“ მნიშვნელობით.
 დედამიწის ზედაპირზე გრავიტაციის ვარიაციების გამო, ქანქარისადმი ეს მიდგომა ხშირად იწვევდა შეუსაბამობებს სიგრძის მნიშვნელობის განსაზღვრისას და ამის ნაცვლად, პროტოტიპის მრიცხველის ზოლი აგებული იყო, როგორც „დედამიწის ეკვატორიდან ჩრდილოეთ პოლუსამდე მანძილის ერთი ათი მილიონი, რომელიც იზომება პარიზის გავლით მერიდიანზე“. ამის გამო, სიგრძისა და დროის მნიშვნელობები ახლა ერთმანეთისგან დამოუკიდებლად იქნა მიღებული და შედეგად, დედამიწის გრავიტაცია აჩქარებას პროტოტიპის მეტრიანი ზოლის სიგრძის მიხედვით წარმოადგენდა, რის გამოც დღეს „g“ 9.8066 მ/წმ²-ად ითვლება და არა π² მ/წმ²-ად. ამ ქანქარას განტოლების ნიუტონის მეორე კანონთან და აინშტაინის ეკვივალენტობის პრინციპთან შერწყმის შემდეგ, ავტორმა აღმოაჩინა, რომ რაღაც საოცარი ხდება, როდესაც დროის, სიგრძის, ძალისა და ენერგიის ერთეულების მნიშვნელობები „ერთზეა“ დაყენებული (სურ. 4).
 
-<img width="657" height="553" alt="translated_image_ka (2)" src="https://github.com/user-attachments/assets/9702a298-8639-482e-919b-1610e257d74d" />
+<img width="657" height="553" alt="translated_image_ka (2)" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/sinatlis_sichqare.png" />
 
 
 სურ. 4. სინათლის სიჩქარე უნდა იყოსგანსაზღვრულია, როგორც „ზუსტად 299,792,458 მეტრი წამში ვაკუუმში,
@@ -209,7 +209,7 @@ www.tsijournals.com | February-2018
 impossible for any circle to produce the exact same area as any square. Like the speed of light, π is a value that speaks to the
 design of the cosmos (FIG. 1-3).
 
-<img width="654" height="265" alt="image" src="https://github.com/user-attachments/assets/3f076924-4c58-43c2-8987-d37767905fe8" />
+<img width="654" height="265" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/circumference.png" />
 
 FIG. 1. Like the speed of light, π is a value that speaks to the design of the cosmos.
 The earliest written approximations of π were displayed by the fraction 25/8 found in Egypt and Babylon, dating as far back
@@ -219,7 +219,7 @@ that π was between 223/71 and 22/7, a value of roughly 3.1408. The development 
 mathematician John Wrench to accurately reach 1,120 digits in 1949 and today with supercomputing power more than a
 trillion ongoing digits have been calculated.
 
-<img width="538" height="353" alt="image" src="https://github.com/user-attachments/assets/93c54094-530e-4e03-8a32-d4b0c714982a" />
+<img width="538" height="353" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/346.png" />
 
 FIG. 2. Greek mathematician Archimedes used a geometrical approach by drawing a hexagon inside and outside of a
 circle and doubling the number of sides until he reached a 96-sided polygon.
@@ -233,7 +233,7 @@ of “ π 2 m/s 2
 www.tsijournals.com | February-2018
 3
 
-<img width="576" height="411" alt="image" src="https://github.com/user-attachments/assets/af48349a-6f80-4f85-b57e-491f3be5f22e" />
+<img width="576" height="411" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/pendulum.png" />
 
 FIG. 3. Upon using the equation that describes the half-period of a pendulum, if T and L are both set as “one”, the
 acceleration due to Earth’s gravity must be represented by a value of “ π 2 m/s 2
@@ -247,7 +247,7 @@ length, which is why today “ g ” is considered 9.8066 m/s 2 rather than π 2
 with Newton’s Second Law and Einstein’s Equivalence Principle, the author found that something amazing happens when
 the unit values for time, length, force and energy are all set to “one” (FIG. 4).
 
-<img width="636" height="516" alt="image" src="https://github.com/user-attachments/assets/fef48388-41d8-412e-a6d3-19a4aa5c06eb" />
+<img width="636" height="516" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/light_speed.png" />
 
 FIG. 4. The speed of light should be defined as “exactly 299,792,458 meters per second in a vacuum,
 when values of length and time are determined at a gravitational field strength of π 2 m/s 2
@@ -396,9 +396,9 @@ det kan låta 🎶  som unglaublicht sagan, men jag påminner att i Georgienù
 
 https://youtu.be/1VL2fl1_wB8
 
-<img width="366" height="268" alt="image" src="https://github.com/user-attachments/assets/e3a94bac-b1c8-4dfc-9efc-bad8b5c9e4aa" />
+<img width="366" height="268" alt="image" src="https://github.com/barionleg/qpi/blob/gh-pages/wiki/DB_ეილერის_პიdონერული_განტოლება.png" />
 
-<img width="738" height="418" alt="image" src="https://github.com/user-attachments/assets/f3fc6231-186e-4fcb-9c41-a4fcc368f8f8" />
+<img width="738" height="418" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/eiR%2B1.png" />
 
 
 
@@ -417,7 +417,7 @@ The Point is we can never write out Pi in a fall althoughThe Point is we can nev
 # 🏪 but in my / our githubs free boutique we have one such: 3.142857142857143 that's it! our free boutique cheks gratefulness. If somebody will use it to build Interstellar STARCRAFT, or without body travallings to other habitable vridable Rlanets with Plantes, they off course have enought couriousity and be gratfully to me / us, they arrive personnally to drink a few cups together, because it not happens in every Millenium and even not on every planet! and then I / we will have good bonus for them ... and it will be just great!
 
 
-[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e64adeb7-e0fc-47f6-9b64-1d329f2525aa" />
+[<img width="1366" height="768" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/old_pi_2000_in_decimals.png" />
 ](https://www.youtube.com/watch?v=1VL2fl1_wB8)
 
 თუმცა 2024 წლის 5 მაისს იკაკო გამოთვალა პი დე ჰარმონიკლიცკ, ღომლითაც შეიქმნება ჰარმონიული კვანტური გამოთვლები, ვარსკვლავთშორისი მიმოსვლა ვარპ ტექნოლოგიებზე დაყრდნობით. კლასიკური მოციკა და მუსიკა დაიხვეწება და სამკურნალო სამედიცინო ვერკტუგად გარდაიქმნება. თერმოაკუსტიკა იმდენად განვითარდება, რომ ამ პატარა პლანეტის სახელი ყველას ეცოდინება და მათ მობინადრეებს დიდ პატიცს ნიაგებენ და მადლიერნი იქნებიან მათთი, ვადამიანები ყველა სხვა პლანეტაზე, გალაქტიკაში თუ სხვა სამყაროების ლეიაუთებში თუ ლაიერებში  (შრეებში) ...
