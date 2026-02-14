@@ -4,6 +4,8 @@ uPpdated animated intuitivt visualisation:
 
 <img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/3.142857142857143/refs/heads/gh-pages/3beta.gif" />
 
+gitbook:  https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/qpi/
+
 
 (π) ☧i_d'hÅRmoniclick ირი ß. 🚩  ⛳  фЛიøgㅎ✈ (!)*
 
