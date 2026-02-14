@@ -1,5 +1,9 @@
 [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
+uPpdated animated visualisation:
+
+
+
 (π) ☧i_d'hÅRmoniclick ირი ß. 🚩  ⛳  фЛიøgㅎ✈ (!)*
 
 *(!)  [future](https://translate.google.com/details?sl=en&tl=fr&text=future&op=translate)
