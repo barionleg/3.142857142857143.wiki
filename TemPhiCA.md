@@ -2,7 +2,11 @@
 
 [indexed wiki](https://github-wiki-see.page/m/barionleg/colorbrewerY/wiki/TemPhiCA)
 
-.exe relaise https://github.com/barionleg/colorbrewerY/releases/tag/1.0
+.exe relaise packed to Webapp-win32-x64.rar
+
+download unpack & run TemPiCA.exe to ru jolly Watch TamPiCA
+
+https://github.com/barionleg/colorbrewerY/releases/tag/1.0
 
 [T.E.m.P.h.iCA = enad Rymdhästighets (i CA), tid, mass, energi, pressuRe, för att bestämma korrekt och balanserad marschrüttight fart av det Boende och Vridande Planet (då Planterat av vår roots)](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)_&_[SAAmPi_Circless ](https://github.com/barionleg/3.142857142857143/wiki)
 
