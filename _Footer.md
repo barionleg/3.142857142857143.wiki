@@ -1,4 +1,8 @@
+https://github.com/barionleg/3.142857142857143/blob/gh-pages/comparsion.md
 
+<img width="960" height="747" alt="image" src="https://raw.githubusercontent.com/barionleg/colorbrewerY/8db0f481af1fc42ecda4476f565004354cc25a10/Clock/incirclick/tau.svg" />
+
+SAAm
 
 <img width="806" height="599" alt="d_tiles" src="https://github.com/user-attachments/assets/0a2889a4-0cc8-468e-95a5-51830efe7c50" />
 
