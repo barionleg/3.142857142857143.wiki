@@ -6,7 +6,10 @@
 
 [ΦB magnetic flux](https://en.wikipedia.org/wiki/Magnetic_flux) through a surface is the surface integral of the normal component of the magnetic field B over that surface. It is usually denoted Φ or ΦB.
 
-[<img width="500" height="341" alt="image" src="https://github.com/user-attachments/assets/d4b75f92-df13-4e85-8a3c-b1ca80d3ade8" />](https://en.wikipedia.org/wiki/Magnetic_flux)
+[<img width="300" height="141" alt="image" src="https://github.com/user-attachments/assets/d4b75f92-df13-4e85-8a3c-b1ca80d3ade8" />](https://en.wikipedia.org/wiki/Magnetic_flux)
+
+<img width="299" height="141" alt="image" src="https://github.com/user-attachments/assets/d44b0130-45ed-421c-8fc0-27f114af99ce" />
+
 
 
 https://github.com/barionleg/3.142857142857143/blob/gh-pages/3beta.gif
