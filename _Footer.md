@@ -1,10 +1,17 @@
-# რაფრად ამოდის მზეიი?
+# რაფრად ამოდის მზეიი ი_რკალი'$₽?
+
+⛍ АВÆРµიнное ꙔЮ̂ჼꙚ AbAERµih²Ѳჼ
+
+₽ѤRAglѪჼ ДКㅐიн  
+
+
+https://github.com/barionleg/3.142857142857143/blob/gh-pages/3beta.gif
+
 
 <img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/3.142857142857143/refs/heads/gh-pages/3beta.gif" />
 
 
 
-https://github.com/barionleg/3.142857142857143/blob/gh-pages/3beta.gif
 
 
 https://github.com/barionleg/3.142857142857143/blob/gh-pages/comparsion.md
