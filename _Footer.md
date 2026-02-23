@@ -4,6 +4,8 @@
 
 [₽ѤRAglѪჼ ДКㅐიн  ](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
 
+[symboles math.Pµ© & MÄTRic ∦∦∦∦ ∂ *მ*](https://fr.wikipedia.org/wiki/Table_de_symboles_mathématiques)
+
 [ΦB magnetic flux](https://en.wikipedia.org/wiki/Magnetic_flux) through a surface is the surface integral of the normal component of the magnetic field B over that surface. It is usually denoted Φ or ΦB.
 
 [<img width="300" height="141" alt="image" src="https://github.com/user-attachments/assets/d4b75f92-df13-4e85-8a3c-b1ca80d3ade8" />](https://en.wikipedia.org/wiki/Magnetic_flux)
