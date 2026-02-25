@@ -74,6 +74,11 @@ ___
 
 [Stereographic_projection_of_rational_points](https://en.wikipedia.org/wiki/File:Stereographic_projection_of_rational_points.svg)
 
+https://github.com/barionleg/eopIoratoria/wiki
+
+[<img width="500" height="444" alt="image" src="https://github.com/user-attachments/assets/7865c1a6-df88-4f6e-9817-68cece0e8122" />
+](https://github.com/barionleg/eopIoratoria/wiki)
+
 [3-sphere](https://en.wikipedia.org/wiki/3-sphere)
 
 [<img width="500" height="444" alt="image" src="https://github.com/user-attachments/assets/b87184b9-c45b-4cc8-8790-1b194c4d642b" />
