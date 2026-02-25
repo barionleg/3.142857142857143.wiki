@@ -34,6 +34,9 @@ ___
 
 <img width="600" height="770" alt="image" src="https://raw.githubusercontent.com/barionleg/qpi/refs/heads/gh-pages/wiki/saami_flaggan_med_qpi.png" />
 
+[I would like to partial dedication to SAAMi People & Flaggan; looking ways on own related resources like эким востоск мойх грандпарантс и их монументов, живых (dynaminskt's) и& статисктс:](https://forge.apps.education.fr/drne/d3/-/blob/3f3569cc71ed074fa4b9f521f40f3fc489aabec9/examples/custom/custom.html)
+
+https://forge.apps.education.fr/drne/d3/-/blob/3f3569cc71ed074fa4b9f521f40f3fc489aabec9/examples/custom/custom.html
 ___
 ___
 
