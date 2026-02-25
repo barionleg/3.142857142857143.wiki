@@ -1,3 +1,8 @@
+[List_of_formulae_involving_π](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
+
+[<img width="570" height="709" alt="image" src="https://github.com/user-attachments/assets/c70df013-77ad-4e22-bb9a-ffaca6be9289" />
+](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
+
 ### [indexed git wiki:](https://github-wiki-see.page/m/barionleg/3.142857142857143/wiki) 
 
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/0c175270-314e-4a88-bf8f-0eb512c8244d" />
