@@ -1,5 +1,9 @@
 [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
+# BEST from BARIONLEG
+
+(if you see some unknown Ab© Alphabeth SPECTRumm ($₽€©т℞µმბ) Signed, it could be on of next lang by land DBA℞g [ДВАРп ⚙ техн²øЛიгØЯR]: ₾'Georgien HögbÆ℞gs HAgel Winstitutes Setkva && Sitkva enad ქარრთული); ₽_RussiAИ Physic Chemie Pycckuü = Русский, $_₽RussIAN (CÅLЯRSCA Deutsch), ÅnДströmm (*SVÄLBÅRg_ITALIC*) or *Ångströmm* NORDICS.
+
 uPpdated animated intuitivt visualisation:
 
 <img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/3.142857142857143/refs/heads/gh-pages/3beta.gif" />
