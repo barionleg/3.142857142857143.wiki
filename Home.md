@@ -1,6 +1,6 @@
 [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
-ვ.IЧZBSΛIЧZBSΛIЧз  (wroten by Ab©'s; arrived when wikid @[alt-app-installer](https://github.com/barionleg/alt-app-installer/wiki/))
+## ვ.IЧZBSΛIЧZBSΛIЧз  (wroten by Ab©'s; arrived when wikid @[alt-app-installer](https://github.com/barionleg/alt-app-installer/wiki/))
 
 
 # BEST from BARIONLEG
