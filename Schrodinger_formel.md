@@ -1,0 +1,3 @@
+Schrödinger_formel
+
+ħ
