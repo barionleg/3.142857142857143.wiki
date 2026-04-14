@@ -1,3 +1,20 @@
-Schrödinger_formel
+# [Schrödinger_formel](https://github.com/barionleg/3.142857142857143/wiki/Schrodinger_formel)
 
-ħ
+
+
+[Schrödinger_formel](https://github.com/barionleg/3.142857142857143/wiki/Schrodinger_formel)
+
+[iħ*(მΨ/მt)=ĤΨ](http://nuclphys.sinp.msu.ru/sem2/sem04.html)
+
+
+
+![QuantumHarmonicOscillatorAnimation](https://github.com/user-attachments/assets/92135243-a336-4fc5-aa2b-b4412c41521e)
+
+
+
+
+[Подробнее](https://commons.wikimedia.org/wiki/File:QuantumHarmonicOscillatorAnimation.gif)
+Сравнение [концепций классического](https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D0%BC%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BB%D0%B5%D0%B1%D0%B0%D0%BD%D0%B8%D1%8F) и [квантового гармонического осциллятора](https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B3%D0%B0%D1%80%D0%BC%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D1%81%D1%86%D0%B8%D0%BB%D0%BB%D1%8F%D1%82%D0%BE%D1%80) для одиночной бесспиновой частицы. Эти два процесса сильно различаются. Классический процесс (A — B) представлен как движение частицы по траектории. В квантовом процессе (C — H) такой траектории нет. Движение квантового осциллятора похоже на волновое; здесь вертикальная ось показывает действительную часть (синий цвет) и мнимую часть (красный цвет) волновой функции. Панели (C — F) показывают четыре различных решения [уравнения Шрёдингера](https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A8%D1%80%D1%91%D0%B4%D0%B8%D0%BD%D0%B3%D0%B5%D1%80%D0%B0) для стоячей волны. На панелях (G — H) показаны две разные волновые функции, которые являются решениями уравнения Шрёдингера, но не являются стоячими волнами
+
+
+
