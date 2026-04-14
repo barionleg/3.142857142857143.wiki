@@ -6,7 +6,10 @@
 
 [iħ*(მΨ/მt)=ĤΨ](http://nuclphys.sinp.msu.ru/sem2/sem04.html)
 
+___
+___
 
+## [Волновая_функция](https://ru.wikipedia.org/wiki/Волновая_функция)
 
 ![QuantumHarmonicOscillatorAnimation](https://github.com/user-attachments/assets/92135243-a336-4fc5-aa2b-b4412c41521e)
 
