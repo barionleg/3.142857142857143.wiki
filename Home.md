@@ -1,5 +1,39 @@
 # [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
+## тØ define own PI in .js code
+
+```
+const PI = 3.142857142857143;
+
+```
+
+## უფრო ვრცლად:
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript const</h2>
+
+<p id="demo"></p>
+
+<script>
+try {
+  const PI = 3.142857142857143;
+  PI = 3.14;
+}
+catch (err) {
+  document.getElementById("demo").innerHTML = err;
+}
+</script>
+
+</body>
+</html>
+
+```
+
+
 #### 픃 beneficialy I choose it for qPi ('pyuh' (ფუф) are transkiption from Assambler iKOREAN iKOOPEECK & other Solar Symbols dedikated to GrandParant & Parants Creators, Founders ... by "Maipinzelos" Sadgegrdzelo (skål) Principals;) 
 
 ## ვ.IЧZBSΛIЧZBSΛIЧз  (wroten by Ab©'s; arrived when wikid @[alt-app-installer](https://github.com/barionleg/alt-app-installer/wiki/))
