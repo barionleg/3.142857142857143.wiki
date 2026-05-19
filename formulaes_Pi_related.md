@@ -18,7 +18,7 @@ where L and w are, respectively, the perimeter and the width of any curve of con
 
 where A is the area of a circle. More generally,
 
-# A n= πab
+# A=πab
 
 where A is the area enclosed by an ellipse with semi-major axis a and semi-minor axis b.
 
@@ -26,7 +26,7 @@ where A is the area enclosed by an ellipse with semi-major axis a and semi-minor
 
 <img width="544" height="65" alt="image" src="https://github.com/user-attachments/assets/6cb7949f-b93c-40dc-a58f-dd2faa145d4b" />
 
-# A=4π r²
+# A=4πr²
 
 where A is the area between the witch of Agnesi and its asymptotic line; r is the radius of the defining circle.
 
