@@ -30,7 +30,7 @@ where A is the area enclosed by an ellipse with semi-major axis a and semi-minor
 
 where A is the area between the witch of Agnesi and its asymptotic line; r is the radius of the defining circle.
 
-## [see attached .pdf](https://barionleg.github.io/3.142857142857143/wiki/List_of_formulae_involving_π_Wikipedia.pdf)
+## [see attached .pdf](https://barionleg.github.io/3.142857142857143/wiki/List_of_formulae_involving_pi_Wikipedia.pdf)
 
 
 
