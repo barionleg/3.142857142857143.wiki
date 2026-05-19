@@ -24,12 +24,13 @@ where A is the area enclosed by an ellipse with semi-major axis a and semi-minor
 
 <img width="334" height="60" alt="image" src="https://github.com/user-attachments/assets/be8e34f9-667b-4dd3-83dc-6c4cf275fc51" />
 
-where C is the circumference of an ellipse with semi-major axis a and semi-minor axis b and {\displaystyle a_{n},b_{n}} are the arithmetic and geometric iterations of {\displaystyle \operatorname {agm} (a,b)}, the arithmetic-geometric mean of a and b with the initial values {\displaystyle a_{0}=a} and {\displaystyle b_{0}=b}.
+<img width="544" height="65" alt="image" src="https://github.com/user-attachments/assets/6cb7949f-b93c-40dc-a58f-dd2faa145d4b" />
 
 # A=4π r²
 
 where A is the area between the witch of Agnesi and its asymptotic line; r is the radius of the defining circle.
 
-{\displaystyle A={\frac {\Gamma (1/4)^{2}}{2{\sqrt {\pi }}}}r^{2}={\frac {\pi r^{2}}{\operatorname {agm} (1,1/{\sqrt {2}})}}}
+## [see attached .pdf](https://barionleg.github.io/3.142857142857143/wiki/List_of_formulae_involving_π_ Wikipedia.pdf)
+
 
 
