@@ -99,7 +99,21 @@ so called AI or ИИ's answers (actually on georgien: ქვევრს რა�
 
 OBS! U+2262 ≢ not identical to (&nequiv;, &NotCongruent;) is the same symbol with a slash through it, indicating the negation of its mathematical meaning. When The triple bar character in Unicode is code point U+2261 ≡ identical to (&Congruent;, &equiv;).
 
-OBS2! 
+OBS2! ⦀ [U+2980](https://www.compart.com/en/unicode/U+2980) Triple Vertical Bar Delimiter, at Block: Miscellaneous Mathematical Symbols-B, [U+2980](https://www.compart.com/en/unicode/block/U+2980) - [U+29FF](https://www.compart.com/en/unicode/block/U+29FF)
+
+OBS3! [bar.triple (U+2980 ⦀ TRIPLE VERTICAL BAR DELIMITER) does not stretch](https://github.com/typst/typst/issues/1076)
+
+Description The triple vertical bar is not stretched/scaled by the [lr function](https://typst.app/docs/reference/math/lr/#lr-summary), where [l](https://www.google.com/search?q=letter+l&sca_esv=1809822b3b78e022&sxsrf=APpeQnu9zVmgjVJ_aj_hlvVN2bpEWyuHzg%3A1785020631931&ei=10BlatGrOKWHkdUPyqqygQU&biw=1240&bih=559)=L in 'lr':
+
+```
+$ lr(bar 1/2 bar) $
+$ lr(bar.double 1/2 bar.double) $
+$ lr(bar.triple 1/2 bar.triple) $
+
+```
+
+
+
 
 [ħ](https://ru.wikipedia.org/wiki/Постоянная_Планка)*v= [?](https://www.google.com/search?q=%C4%A7*v%3D&sca_esv=929b5a7cef17ea10&sxsrf=APpeQnuMyH1XoYvNRLSyVKg6EqkqUAug3g%3A1784984542934&ei=3rNkatPHOJyHkdUP5piciQ4&biw=1240&bih=559)
 
@@ -115,7 +129,7 @@ Angular VeloCity (maybe TemPeRAtuRe are universal constant for everyting, wich a
 
 მაღალმთიანი სეტყვის შემსწავლელი ვინსტიტუტი სეტყვა & სიტყვა;
 
-Högbærgs hÄgel Winstitutet Sitkva & Setkva by Ikako b. (b means Note);
+Högbærgs hÄgel Winstitutet Sitkva & Setkva by [Ikako b.](https://github.com/barionleg) (b means [Note ♭](https://aibolem.github.io/unicodes/unicode.html#notes:~:text=%E1%A2%A9-,Musical%20Symbols,-4991%20Rl));
 
 Other names: angular speed, angular rate 
 
@@ -362,4 +376,4 @@ https://en.wikipedia.org/wiki/Hydrogen_atom
 
 P.S.
 
-მე ვთვლი რომ ერთი ძუძუ არ მოუხდება ქალს და ამიტომ ბოლოს თუაა ა სჯობს აა იყოს  ანუ გამომდინარე  /)აა (ქალის ბიუსტის ძველი ემოჯიდან) 
+მე ვთვლი რომ ერთი ძუძუ არ მოუხდება ქალს და ამიტომ ბოლოს თუაა ა სჯობს აა იყოს  ანუ გამომდინარე  /)აა (ქალის ბიუსტის ძველი ემოჯიდან) Block:	[Miscellaneous Mathematical Symbols-B, U+2980 - U+29FF](https://www.compart.com/en/unicode/block/U+2980)
