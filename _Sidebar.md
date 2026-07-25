@@ -366,6 +366,13 @@ https://en.wikipedia.org/wiki/Hydrogen_atom
 [<img width="150" height="120" alt="image" src="https://github.com/user-attachments/assets/d06e457e-e604-44a5-b523-f5b54c7ec314" />
 ](https://upload.wikimedia.org/wikipedia/commons/a/a4/Hydrogen_1.svg)
 
+თუ რა მინდოდა ამ ტყეში, ანუ მოცივავებში ნავხე ესი [ascii](https://www.ascii-code.com/) [ЂMTrk](https://www.google.com/search?q=ascii+%D0%82MTrk&sca_esv=929b5a7cef17ea10&sxsrf=APpeQnvYy8HyH45gybaC3-1YUGvjHDMOIQ%3A1784984162715&ei=YrJkavuIK5LYkdUPwoX-gAE&biw=1240&bih=498), სადანა და რაფრა შეიტყობთ თქვენი სწორი Agerande'ს შემთხვევაში ...
+
+მე მერგო წილად ეს ხვედრი, ანუ გენი, რაღაცისადმი სიმარჯვე, თუ ადრე წერდნენ იქანე წევიდა, მევიდა, ჭამა, შოუყვარდა და სხვა ტრანსკრიბციებს და მშვენიერი მწერლის ტატუსებს აგროვებდნენ, ჩვენს სტატისტიკის ბიუროში, რუსთაველის ვოცდავორში ... ახლა, შენ ხარ ჩქიმი ბუტონი, ამ კვად ვებზე და მის წარმოებაზე მქვიან კვამპაზიტვარიი? აანუ varsogåda ბ.ჹეჼ჻ი ([сюда пожалуйте, илижек пожалуйста, varsogåda!](https://vk.ru/wall-199607151_23060)) on Physic Chemie Ski enad dialect Pycckuü = Ру_С_ский; like machine language [Python](https://www.w3schools.com/python/); и вообще Зачем мелочиться, когда ħ¥i волочиться ... ;)
+
+VlGARI IRAGL Λövoviç (Лёвовичიი, მიტო წერია ლ უკუღმა, რომ მასთე ხედავდა კვასმოსიდან, ინსულტამდე, როცა თასების თასი გოუკეთა მადანე და ე.წ. კომპ_არტიამ, რომელიც კომპიუტერული ხელოვნების აბრევიატურაა სინამდვილეში, თარსიავო მაგივო ... მეტროში ყურმოკრულზე ... ჯანიბეკოვის იეფექტი არ ახლოვდებოდეს, გეტყოდით რაცხას სიმერულად; $'umePul l'uPemiZ; ლირეტიზ ... ) 
+
+ciao ...
 
 
 ... be continued
