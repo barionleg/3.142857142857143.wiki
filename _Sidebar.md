@@ -95,6 +95,12 @@ so called AI or ИИ's answers (actually on georgien: ქვევრს რა�
 
 [Faux, la dimension de la constante de Planck (h ℎ ) est 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 − 1 (et non 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 ), ce qui correspond à une énergie multipliée par un temps.](https://www.google.com/search?q=B.+la+dimension+de+la+constante+de+Planck+est+%3A+M.L%C2%B2.T&sourceid=chrome&ie=UTF-8)
 
+ħ [≡](https://en.wikipedia.org/wiki/Triple_bar) *h*/2π
+
+OBS! U+2262 ≢ not identical to (&nequiv;, &NotCongruent;) is the same symbol with a slash through it, indicating the negation of its mathematical meaning. When The triple bar character in Unicode is code point U+2261 ≡ identical to (&Congruent;, &equiv;).
+
+OBS2! 
+
 [ħ](https://ru.wikipedia.org/wiki/Постоянная_Планка)*v= [?](https://www.google.com/search?q=%C4%A7*v%3D&sca_esv=929b5a7cef17ea10&sxsrf=APpeQnuMyH1XoYvNRLSyVKg6EqkqUAug3g%3A1784984542934&ei=3rNkatPHOJyHkdUP5piciQ4&biw=1240&bih=559)
 
 Angular VeloCity (maybe TemPeRAtuRe are universal constant for everyting, wich are inclouded?, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
@@ -105,7 +111,7 @@ Angular VeloCity (maybe TemPeRAtuRe are universal constant for everyting, wich a
 
 <img width="100" height="121" alt="Rotating_Sphere" src="https://github.com/user-attachments/assets/74ce0c54-fa3c-4e83-b9f0-09be0d9909ee" />
 
-# Are angular frequency equal to Angular speed a velocity? (კანეშნა დილიდან მართალი ვიყავი საკითხზე, ისევე, როგორც შვედურად თუ დეიტსლანგურად თომარისას, როდესაც სხვა გზა არ გაქვს, ვიდრე გენკოდიდან გამაიღო სიტყვა)
+# Are angular frequency equal to Angular speed a velocity? ("კანეშნა", დილიდან მართალი ვიყავი საკითხზე, ისევე, როგორც შვედურად თუ დეიტსლანგურად თომარისას, როდესაც სხვა გზა არ გაქვს, ვიდრე გენკოდიდან გამაიღო სიტყვა)
 
 მაღალმთიანი სეტყვის შემსწავლელი ვინსტიტუტი სეტყვა & სიტყვა;
 
