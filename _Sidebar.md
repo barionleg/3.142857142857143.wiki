@@ -87,3 +87,6 @@ https://github.com/barionleg/eopIoratoria/wiki
 ___
 ___
 
+Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (velocity)  
+
+ω = v / r
