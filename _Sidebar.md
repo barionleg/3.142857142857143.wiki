@@ -97,7 +97,33 @@ so called AI or ИИ's answers (actually on georgien: ქვევრს რა�
 
 ħ*v=
 
-Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
+Angular VeloCity (maybe TemPeRAtuRe are universal constant for everyting, wich are inclouded?, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
+
+
+[A sphere rotating around an axis. Points farther from the axis move faster, satisfying
+](https://en.wikipedia.org/wiki/Angular_frequency)
+
+<img width="100" height="121" alt="Rotating_Sphere" src="https://github.com/user-attachments/assets/74ce0c54-fa3c-4e83-b9f0-09be0d9909ee" />
+
+# Are angular frequency equal to Angular speed a velocity? (კანეშნა დილიდან მართალი ვიყავი საკითხზე, ისევე, როგორც შვედურად თუ დეიტსლანგურად თომარისას, როდესაც სხვა გზა არ გაქვს, ვიდრე გენკოდიდან გამაიღო სიტყვა)
+
+მაღალმთიანი სეტყვის შემსწავლელი ვინსტიტუტი სეტყვა & სიტყვა;
+
+Högbærgs hÄgel Winstitutet Sitkva & Setkva by Ikako b. (b means Note);
+
+Other names: angular speed, angular rate 
+
+Common symbols ω 
+
+SI unit radian per second (rad/s) 
+
+Other units degrees per second (°/s) 
+
+In SI base units s^−1 
+
+Derivations from other quantities ω = 2πrad⋅ν, ω = dθ/dt 
+
+Dimension T^-1
 
 ω = v / r  Уравнение ω = v / r определяет [Угловая скорость](https://en.wikipedia.org/wiki/Angular_velocity) — линейная скорость, деленная на радиус. В нем указано, что ω — угловая скорость, v — линейная скорость, а r — радиус.
 
@@ -108,11 +134,9 @@ Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (veloci
 
 Угловая скорость [ω](https://en.wikipedia.org/wiki/Omega) больше частоты вращения [ν](https://en.wikipedia.org/wiki/Nu_(Greek)) в 2π раз.
 
-[<img width="252" height="380" alt="image" src="https://github.com/user-attachments/assets/68b19cdf-1076-4300-bb60-ccadea8bdaf0" />
+[<img width="252" height="380" alt="image" src="https://github.com/user-attachments/assets/210694c4-2da3-4464-ac95-4114a8189ac9" />
 ](https://upload.wikimedia.org/wikipedia/commons/c/c9/AngularFrequency.gif)
 
-
-<img width="100" height="121" alt="Rotating_Sphere" src="https://github.com/user-attachments/assets/74ce0c54-fa3c-4e83-b9f0-09be0d9909ee" />
 
 
 [Bohr_model](https://en.wikipedia.org/wiki/Bohr_model)
