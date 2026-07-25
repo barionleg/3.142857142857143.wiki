@@ -94,3 +94,11 @@ Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (veloci
 ω = v / r
 
 ... be continued
+
+20260725 RAЯI$ (ÅTykc) 
+
+ი. ღილიფოლაქიაა 
+
+P.S.
+
+მე ვთვლი რომ ერთი ძუძუ არ მოუხდება ქალს და ამიტომ ბოლოს თუაა ა სჯობს აა იყოს  ანუ გამომდინარე  /)აა (ქალის ბიუსტის ძველი ემოჯიდან) 
