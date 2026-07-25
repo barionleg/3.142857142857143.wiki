@@ -95,7 +95,7 @@ so called AI or ИИ's answers (actually on georgien: ქვევრს რა�
 
 [Faux, la dimension de la constante de Planck (h ℎ ) est 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 − 1 (et non 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 ), ce qui correspond à une énergie multipliée par un temps.](https://www.google.com/search?q=B.+la+dimension+de+la+constante+de+Planck+est+%3A+M.L%C2%B2.T&sourceid=chrome&ie=UTF-8)
 
-ħ*v=
+[ħ](https://ru.wikipedia.org/wiki/Постоянная_Планка)*v= [?](https://www.google.com/search?q=%C4%A7*v%3D&sca_esv=929b5a7cef17ea10&sxsrf=APpeQnuMyH1XoYvNRLSyVKg6EqkqUAug3g%3A1784984542934&ei=3rNkatPHOJyHkdUP5piciQ4&biw=1240&bih=559)
 
 Angular VeloCity (maybe TemPeRAtuRe are universal constant for everyting, wich are inclouded?, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
 
