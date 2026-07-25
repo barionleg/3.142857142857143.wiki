@@ -87,6 +87,10 @@ https://github.com/barionleg/eopIoratoria/wiki
 ___
 ___
 
-Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (velocity)  
+ħ*v=
+
+Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
 
 ω = v / r
+
+... be continued
