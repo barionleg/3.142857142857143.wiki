@@ -103,6 +103,17 @@ Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (veloci
 
 <img width="200" height="56" alt="image" src="https://github.com/user-attachments/assets/4f24304e-b0fe-47ab-8b40-6e8c7d579449" />
 
+[Angular_frequency
+](https://en.wikipedia.org/wiki/Angular_frequency)
+
+Угловая скорость [ω](https://en.wikipedia.org/wiki/Omega) больше частоты вращения [ν](https://en.wikipedia.org/wiki/Nu_(Greek)) в 2π раз.
+
+[<img width="252" height="380" alt="image" src="https://github.com/user-attachments/assets/68b19cdf-1076-4300-bb60-ccadea8bdaf0" />
+](https://upload.wikimedia.org/wikipedia/commons/c/c9/AngularFrequency.gif)
+
+
+<img width="100" height="121" alt="Rotating_Sphere" src="https://github.com/user-attachments/assets/74ce0c54-fa3c-4e83-b9f0-09be0d9909ee" />
+
 
 [Bohr_model](https://en.wikipedia.org/wiki/Bohr_model)
 
