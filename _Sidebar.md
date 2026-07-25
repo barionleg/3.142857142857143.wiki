@@ -87,11 +87,22 @@ https://github.com/barionleg/eopIoratoria/wiki
 ___
 ___
 
+[La constante de Planck (på française)](https://fr.wikipedia.org/wiki/Constante_de_Planck)
+
+B. la dimension de la constante de Planck est : [M.L².T](https://tutoweb.org/public/uploads/librairie/Innovations%20P%C3%A9dagogiques/PASS/Semestre%201/UE%203%20-%20BIOPHYSIQUE/S1%20-%20Fiche%20Astuce%20-%20PASS%20-%20Physique%20(Equations%20aux%20dimensions).pdf)  on page 8 & 26; at all could be ^-1 a real?
+
+so called AI or ИИ's answers (actually on georgien: ქვევრს რასაც ჩასძახებ, იმასვე ამოგძახებსო ანუ 09ს გოგოების გახმოვანებული ავტომოპასუხე, ურიგებს ყველას თავიანთ წინა ცხოვრებებში ნამოღვაწარს? I3AAK A3Imov or Isaak Azimov serie A-book: Gordon Dickson have a good feletone about: Computers Don't Argue or Машины не Ошибаютсяო, read or listen); now french AI's response, but me are skeptisk about minus 1  :
+
+[Faux, la dimension de la constante de Planck (h ℎ ) est 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 − 1 (et non 𝑀 ⋅ 𝐿 2 ⋅ 𝑇 ), ce qui correspond à une énergie multipliée par un temps.](https://www.google.com/search?q=B.+la+dimension+de+la+constante+de+Planck+est+%3A+M.L%C2%B2.T&sourceid=chrome&ie=UTF-8)
+
 ħ*v=
 
 Angular VeloCity (maybe TemPeRAtuRe, wich could be "Temp" ~~=~~ feloCitY (velocity) of flying object throught gaz or liquide, where T = tid (time in Nordic), e or maybe э = energy, m = mass, Pe = pressuRe (₽reßuРЭ?), ... 
 
-ω = v / r
+ω = v / r  Уравнение ω = v / r определяет [Угловая скорость](https://en.wikipedia.org/wiki/Angular_velocity) — линейная скорость, деленная на радиус. В нем указано, что ω — угловая скорость, v — линейная скорость, а r — радиус.
+
+<img width="200" height="56" alt="image" src="https://github.com/user-attachments/assets/4f24304e-b0fe-47ab-8b40-6e8c7d579449" />
+
 
 [Bohr_model](https://en.wikipedia.org/wiki/Bohr_model)
 
@@ -192,6 +203,98 @@ t
 |
 2
 .
+
+88 key P8iAho or project to play Piano on board of 
+
+MIDI.js - Sequencing in Javascript.
+A0
+Bb0
+B0
+C1
+Db1
+D1
+Eb1
+E1
+F1
+Gb1
+G1
+Ab1
+A1
+Bb1
+B1
+C2
+Db2
+D2
+Eb2
+E2
+F2
+Gb2
+G2
+Ab2
+A2
+Bb2
+B2
+C3
+Db3
+D3
+Eb3
+E3
+F3
+Gb3
+G3
+Ab3
+A3
+Bb3
+B3
+C4
+Db4
+D4
+Eb4
+E4
+F4
+Gb4
+G4
+Ab4
+A4
+Bb4
+B4
+C5
+Db5
+D5
+Eb5
+E5
+F5
+Gb5
+G5
+Ab5
+A5
+Bb5
+B5
+C6
+Db6
+D6
+Eb6
+E6
+F6
+Gb6
+G6
+Ab6
+A6
+Bb6
+B6
+C7
+Db7
+D7
+Eb7
+E7
+F7
+Gb7
+G7
+Ab7
+A7
+Bb7
+B7
+C8
 
 
 [ħ*v=?](https://www.google.com/search?q=%C4%A7*v%3D&sca_esv=929b5a7cef17ea10&sxsrf=APpeQnuMyH1XoYvNRLSyVKg6EqkqUAug3g%3A1784984542934&ei=3rNkatPHOJyHkdUP5piciQ4&biw=1240&bih=559)
