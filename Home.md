@@ -1,5 +1,8 @@
 # [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
+https://git.sr.ht/~ecohomica/Harmoniclick-iR-Pi
+
+
 ## тØ define own PI in .js code
 
 ```
