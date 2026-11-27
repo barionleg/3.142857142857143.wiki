@@ -48,6 +48,8 @@ catch (err) {
 
 (if you see some unknown Ab© Alphabeth SPECTRumm ($₽€©т℞µმბ) Signed, it could be on of next lang by land DBA℞g [ДВАРп ⚙ техн²øЛიгØЯR]: ₾'Georgien HögbÆ℞gs HAgel Winstitutes Setkva && Sitkva enad ქარრთული); ₽_RussiAИ Physic Chemie Pycckuü = Русский, $_₽RussIAN (CÅLЯRSCA Deutsch), ÅnДströmm (*SVÄLBÅRg_ITALIC*) or *Ångströmm* NORDICS.
 
+[mₐ](https://www.google.com/search?q=%D0%BC%D0%B0%D1%81%D1%81%D0%B0+%D1%8F%D0%B4%D1%80%D0%B0+%D0%B0%D1%82%D0%BE%D0%BC%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4%D0%B0+%D0%B2+m%E2%82%90&sca_esv=d98dd52cc4e95a10&udm=14&biw=1280&bih=591&sxsrf=AKL5yDgBQ7bNzWZJmn8WjzWETmP8U1bSEQ%3A1795725178138&ei=epcIa4HdB7jV7M8P6aKlwAQ&ved=2ahUKEwiBgu3KvaaYAxW4KvsDHWlRCUgQ4dUDegQIBhAM&uact=5&oq=%D0%BC%D0%B0%D1%81%D1%81%D0%B0+%D1%8F%D0%B4%D1%80%D0%B0+%D0%B0%D1%82%D0%BE%D0%BC%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4%D0%B0+%D0%B2+m%E2%82%90&gs_lp=Ehlnd3Mtd2l6LW1vZGVsZXNzLXdlYi1vbmx5IjfQvNCw0YHRgdCwINGP0LTRgNCwINCw0YLQvtC80LAg0LLQvtC00L7RgNC-0LTQsCDQsiBt4oKQMgUQABjvBTIFEAAY7wUyBRAAGO8FMgUQABjvBTIFEAAY7wVI2bsBUIECWLS0AXABeACQAQCYAZsBoAHoAqoBAzMuMbgBA8gBAPgBAfgBApgCBaACiQPCAgQQABgewgIIEAAYgAQYogTCAgYQABgWGB6YAwCIBgGSBwM0LjGgB8oRsgcDMy4xuAf9AsIHBTItNC4xyAcWgAgB&sclient=gws-wiz-modeless-web-only) = [mass atomique](https://en.wikipedia.org/wiki/Atomic_mass)
+
 uPpdated animated intuitivt visualisation:
 
 <img width="720" height="228" alt="image" src="https://raw.githubusercontent.com/barionleg/3.142857142857143/refs/heads/gh-pages/3beta.gif" />
