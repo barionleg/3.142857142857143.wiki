@@ -51,6 +51,6 @@ ___
 
 # what if repository marked [Archiveprogram.github](https://archiveprogram.github.com/faq/) ...
 
-# # other archives:  https://archive.softwareheritage.org/vault/
+## other archives:  https://archive.softwareheritage.org/vault/
 
 ### https://web.archive.org/
