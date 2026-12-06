@@ -41,3 +41,33 @@ https://www.youtube.com/watch?v=jzJBuuAwXrc
 # |_________________________________________ 1cm___|
 
 <img width="596" height="488" alt="image" src="https://github.com/user-attachments/assets/388dad3c-48e0-4cdf-9e1b-c2eb08d66e44" />
+
+___
+___
+
+სადღეგრძელოს Articles skål:
+
+https://github.com/aibolem/webmscore/blob/webmscore/web-example/obmw/readme.md
+
+https://github.com/barionleg/eopIoratoria/wiki
+
+https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis
+
+https://github.com/barionleg/cellular-automata-post/wiki/Sequencing-Секвенирование
+
+not about, but!
+
+https://github.com/barionleg/ol-ext/wiki
+
+https://github.com/barionleg/qpi/wiki/00
+
+https://github.com/barionleg/wave-interference/wiki/cellular‐automata‐post
+
+search results:  https://github.com/search?q=owner%3Abarionleg+სადღეგრძელო&type=wikis&p=2
+
+https://github.com/aibolem/webmscore/blob/6fd5979e5217285f7da249e10959cccff2195781/web-example/obmw/readme.md?plain=1#L19
+
+
+
+
+
